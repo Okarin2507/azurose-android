@@ -1,0 +1,24 @@
+[package]
+name = "azurose-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+fast_image_resize.workspace = true
+image.workspace = true
+indexmap.workspace = true
+lofty.workspace = true
+material-colors.workspace = true
+rayon.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+urlencoding.workspace = true
+libc = "0.2"
+
+[features]
+# Audio/cover fixtures and a serialised app-dir sandbox for tests (also used by azurose-ffi).
+test-fixtures = []

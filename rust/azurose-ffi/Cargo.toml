@@ -1,0 +1,20 @@
+[package]
+name = "azurose-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lib]
+name = "azurose_ffi"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+azurose-core = { path = "../azurose-core" }
+azurose-usb = { path = "../azurose-usb" }
+serde_json.workspace = true
+thiserror.workspace = true
+uniffi.workspace = true
+
+[dev-dependencies]
+azurose-core = { path = "../azurose-core", features = ["test-fixtures"] }
