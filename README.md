@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived.** Azurose for Android now lives in the
+> [Okarin2507/azurose](https://github.com/Okarin2507/azurose) monorepo, under
+> [`legacy/android`](https://github.com/Okarin2507/azurose/tree/main/legacy/android), while Azurose is rebuilt as a
+> single Rust core + Flutter app. Existing releases stay available below; future updates are published from
+> the monorepo with the same app ID and signing key, so installed apps upgrade in place.
+
 <div align="center">
 
 <img src="assets/azurose.png" width="104" alt="Azurose logo">
